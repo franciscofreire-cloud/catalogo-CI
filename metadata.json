@@ -1,0 +1,7 @@
+{
+  "name": "Catalogo Online",
+  "description": "A modern, mobile-first catalog system for multiple stores (Sweets and Accessories) with WhatsApp integration and a full administrative dashboard.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
